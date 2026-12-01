@@ -1,0 +1,74 @@
+{
+    "Ar36": {
+        "error": 0.0001217745631112382,
+        "error_type": "",
+        "fit": "previous",
+        "references": [
+            {
+                "exclude": false,
+                "record_id": "bu-FC-J-23202"
+            }
+        ],
+        "value": 0.011321769333087702
+    },
+    "Ar37": {
+        "error": 0.002256528612262628,
+        "error_type": "",
+        "fit": "previous",
+        "references": [
+            {
+                "exclude": false,
+                "record_id": "bu-FC-J-23202"
+            }
+        ],
+        "value": 0.03464953131993767
+    },
+    "Ar38": {
+        "error": 0.0018191774257099822,
+        "error_type": "",
+        "fit": "previous",
+        "references": [
+            {
+                "exclude": false,
+                "record_id": "bu-FC-J-23202"
+            }
+        ],
+        "value": 0.0021823210928548498
+    },
+    "Ar39": {
+        "error": 0.004347626469273408,
+        "error_type": "",
+        "fit": "previous",
+        "references": [
+            {
+                "exclude": false,
+                "record_id": "bu-FC-J-23202"
+            }
+        ],
+        "value": 0.019632585299700273
+    },
+    "Ar40": {
+        "error": 0.006111288509961791,
+        "error_type": "",
+        "fit": "previous",
+        "references": [
+            {
+                "exclude": false,
+                "record_id": "bu-FC-J-23202"
+            }
+        ],
+        "value": 1.4512759360405687
+    },
+    "Ar41": {
+        "error": 0.0010263925319961076,
+        "error_type": "",
+        "fit": "previous",
+        "references": [
+            {
+                "exclude": false,
+                "record_id": "bu-FC-J-23202"
+            }
+        ],
+        "value": 0.00725911210177281
+    }
+}
